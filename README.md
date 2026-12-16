@@ -1,32 +1,33 @@
 # FitTrack 🏋️
 
-**FitTrack** is a fitness and workout tracking application built with Flutter. It helps users organize their workouts, track their weight progress, and maintain a healthy lifestyle.
+**A Flutter Fitness Tracking Application**
 
-The application provides an Arabic user interface with a modern dark design and orange accents.
+FitTrack is a fitness tracking mobile application designed to help users manage their workouts, monitor their body weight, and track their fitness progress through a simple and modern interface.
 
 ## ✨ Features
 
-- **User Registration:** Create personal accounts with name, height, and weight.
-- **Multiple User Accounts:** Save and switch between different user profiles.
-- **Workout Library:** Browse exercises and view workout details.
-- **Exercise API Integration:** Retrieve exercise data using an external API.
-- **Workout Sessions:** Start workouts, track session duration, manage sets, and complete sessions.
-- **Progress Tracking:** Monitor weight changes and maintain a weight history.
-- **Profile Management:** View and update personal information.
-- **Local Storage:** Save user accounts and individual weight records locally.
-- **Form Validation:** Validate registration inputs.
-- **Navigation & Route Protection:** Manage navigation using GoRouter.
+- **User Authentication:** User registration, form validation, and session management.
+- **Workout Library:** Browse and explore available exercises.
+- **Workout Details:** View exercise information and start workout sessions.
+- **Workout Timer:** Track workout duration, sets, and rest periods.
+- **Progress Tracking:** Monitor weight changes through a visual progress chart.
+- **User Profiles:** Manage personal information and fitness data.
+- **Data Persistence:** Save user information and weight history locally.
+- **Remote API Integration:** Fetch additional exercise data using Dio.
+- **State Management:** Manage application state using Riverpod.
+- **Navigation:** Structured navigation and route protection using GoRouter.
 
-## 🛠️ Technologies & Packages
+## 🛠️ Technologies Used
 
-| Technology | Usage |
+| Technology | Purpose |
 |---|---|
-| Flutter & Dart | Application development |
+| Flutter | Cross-platform UI development |
+| Dart | Programming language |
 | Riverpod | State management |
 | GoRouter | Navigation and routing |
-| Dio | API requests |
-| SharedPreferences | Local data storage |
-| Material UI | UI components |
+| Dio | HTTP requests and API integration |
+| SharedPreferences | Local data persistence |
+| CustomPainter | Progress chart visualization |
 
 ## 📁 Project Structure
 
@@ -37,7 +38,7 @@ lib/
 ├── repositories/
 ├── router/
 ├── screens/
-├── utils/
+├── services/
 ├── widgets/
 ├── app_constants.dart
 └── main.dart
@@ -50,30 +51,29 @@ test/
 └── widget_test.dart
 ```
 
-## 🚀 Installation & Setup
+## 🚀 Getting Started
 
-### Requirements
+### Prerequisites
 
 - Flutter SDK
 - Dart SDK
 - Android Studio or Visual Studio Code
-- Android Emulator or a physical device
 
-### Steps
+### Installation
 
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/oe6706/FitTrack.git
 ```
 
-2. Open the project directory:
+2. Navigate to the project directory:
 
 ```bash
-cd fit_track
+cd FitTrack
 ```
 
-3. Install the dependencies:
+3. Install dependencies:
 
 ```bash
 flutter pub get
@@ -85,38 +85,30 @@ flutter pub get
 flutter run
 ```
 
-**Note:** An internet connection is required for features that retrieve exercise data from the external API. Locally stored data and bundled exercise assets are available without API access.
+**Note:** An internet connection is required for fetching remote exercise data from the API.
 
-## 🧪 Testing & Code Analysis
+## 🧪 Testing
 
-Run the automated tests:
-
-```bash
-flutter test
-```
-
-Check code quality:
+Run the following commands to analyze and test the application:
 
 ```bash
 flutter analyze
 ```
 
-## 🎨 UI Design
+```bash
+flutter test
+```
 
-- Arabic user interface.
-- Dark theme.
-- Orange accent color.
-- Exercise images stored in local assets.
-- User-friendly workout and progress screens.
+## 👨‍💻 Developer
 
-## 📌 Project Details
+**Omar Emad (OMVR)**
 
-- **Project:** FitTrack
-- **Version:** 1.0.0
-- **Framework:** Flutter
-- **Language:** Dart
-- **Project Type:** Academic Mobile Application
+GitHub: [@oe6706](https://github.com/oe6706)
+
+## 📌 Repository
+
+[https://github.com/oe6706/FitTrack](https://github.com/oe6706/FitTrack)
 
 ---
 
-**FitTrack — Track your workouts. Monitor your progress. Stay consistent.**
+*FitTrack – Track your workouts. Monitor your progress. Stay consistent.*
