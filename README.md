@@ -17,6 +17,31 @@ FitTrack is a fitness tracking mobile application designed to help users manage 
 - **State Management:** Manage application state using Riverpod.
 - **Navigation:** Structured navigation and route protection using GoRouter.
 
+
+## 📱 Screenshots
+
+### Onboarding
+![Onboarding](screenshots/onboarding.png)
+
+### Home
+![Home](screenshots/home.png)
+
+### Workouts
+![Workouts](screenshots/workouts.png)
+
+### Workout Details
+![Workout Details](screenshots/workout_details.png)
+
+### Progress
+![Progress](screenshots/progress.png)
+
+### Weight Progress
+![Weight Progress](screenshots/weight_progress.png)
+
+### Profile
+![Profile](screenshots/profile.png)
+
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
