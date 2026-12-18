@@ -8,7 +8,7 @@
       "type": "dart",
       "deviceId": "chrome",
       "toolArgs": [
-        "--web-port=59623"
+        "--web-port=59423"
       ]
     }
   ]
