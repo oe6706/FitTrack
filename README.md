@@ -20,25 +20,20 @@ FitTrack is a fitness tracking mobile application designed to help users manage 
 
 ## 📱 Screenshots
 
-### Onboarding
-![Onboarding](screenshots/onboarding.png)
+| Onboarding | Home |
+|---|---|
+| ![Onboarding](screenshots/onboarding.png) | ![Home](screenshots/home.png) |
 
-### Home
-![Home](screenshots/home.png)
+| Workouts | Workout Details |
+|---|---|
+| ![Workouts](screenshots/workouts.png) | ![Workout Details](screenshots/workout_details.png) |
 
-### Workouts
-![Workouts](screenshots/workouts.png)
-
-### Workout Details
-![Workout Details](screenshots/workout_details.png)
-
-### Progress
-![Progress](screenshots/progress.png)
-
-### Weight Progress
-![Weight Progress](screenshots/weight_progress.png)
+| Progress | Weight Progress |
+|---|---|
+| ![Progress](screenshots/progress.png) | ![Weight Progress](screenshots/weight_progress.png) |
 
 ### Profile
+
 ![Profile](screenshots/profile.png)
 
 
